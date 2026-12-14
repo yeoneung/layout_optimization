@@ -1,0 +1,13 @@
+phase,n,attempted,initialized,reasons
+test_nonadaptive,32,60,56,"{""initializer_failed"": 4}"
+test_nonadaptive,64,60,60,{}
+test_nonadaptive,128,60,60,{}
+test_nonadaptive,256,60,60,{}
+test_frozen,32,60,57,"{""initializer_failed"": 3}"
+test_frozen,64,60,60,{}
+test_frozen,128,60,60,{}
+test_frozen,256,60,60,{}
+pooled_core,32,60,56,"{""initializer_failed"": 4}"
+pooled_core,64,60,60,{}
+pooled_core,128,60,60,{}
+pooled_core,256,60,60,{}

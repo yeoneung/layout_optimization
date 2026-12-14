@@ -1,0 +1,9 @@
+n,fill,reset_D_mean,archived_ALNS_mean,diff,provenance
+32,0.9,22.43118921734127,24.0304574605724,-1.5992682432311298,"cross-phase descriptive mean difference, not isolated reset effect"
+32,0.95,17.20508730507324,17.290713502468396,-0.08562619739515753,"cross-phase descriptive mean difference, not isolated reset effect"
+64,0.9,21.753840018279874,21.611642861404988,0.14219715687488588,"cross-phase descriptive mean difference, not isolated reset effect"
+64,0.95,13.96947275937115,14.225173356052995,-0.2557005966818444,"cross-phase descriptive mean difference, not isolated reset effect"
+128,0.9,16.875118695417974,16.727580136422873,0.1475385589951017,"cross-phase descriptive mean difference, not isolated reset effect"
+128,0.95,8.71728969925043,8.83291062453248,-0.1156209252820517,"cross-phase descriptive mean difference, not isolated reset effect"
+256,0.9,9.964406329586009,10.174154655285252,-0.20974832569924295,"cross-phase descriptive mean difference, not isolated reset effect"
+256,0.95,4.671987861794081,4.759171322420894,-0.0871834606268127,"cross-phase descriptive mean difference, not isolated reset effect"

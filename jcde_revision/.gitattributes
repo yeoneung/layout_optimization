@@ -1,0 +1,2 @@
+# Preserve the archived byte hashes across Git checkouts.
+* -text !eol

@@ -1,0 +1,26 @@
+comment,status,change_location
+R1.general,"response, revised text or archived-data analysis completed",Overview below; individual locations are given with each numbered response.
+R1.1,"response, revised text or archived-data analysis completed","Title; Section 1, contributions and provenance paragraphs; Section 2; Section 7; Supplement S6. Clean manuscript pp. 1, 3-5 and 27-29."
+R1.2,NEW EXPERIMENT REQUIRED,Section 6.3; Section 7; revised Highlights; REVISION_STATUS.md (remaining experiment). Clean manuscript pp. 21-22.
+R1.3,"response, revised text or archived-data analysis completed",Section 6.3; Supplement S10; analysis/rounds.csv and analysis/disagreements.csv. Clean manuscript p. 24; Supplement p. 11.
+R2.general,"response, revised text or archived-data analysis completed",Overview below; individual locations are given with each numbered response.
+R2.1,"response, revised text or archived-data analysis completed",Title; Section 1; Section 2; Section 6.3; Section 7. Clean manuscript pp. 3-5 and 27-29.
+R2.2,NEW EXPERIMENT REQUIRED,Section 6.3; REVISION_STATUS.md (remaining experiment). Clean manuscript pp. 21-22.
+R2.3,NEW EXPERIMENT REQUIRED,"Section 5.1; Section 7, initialization and operational scope; REVISION_STATUS.md. Clean manuscript pp. 28-29."
+R2.4,"response, revised text or archived-data analysis completed","Section 3.1; Section 7, initialization and operational scope. Clean manuscript pp. 28-29."
+R2.5,NEW EXPERIMENT REQUIRED,Section 5.4; Section 7; Supplement S11; analysis/initialization_coverage.csv; REVISION_STATUS.md. Clean manuscript p. 28; Supplement pp. 12-13.
+R2.6,"response, revised text or archived-data analysis completed",Section 5.4; Section 5.5; Section 6.1; Supplement S9 and S11; analysis/timing.csv. Clean manuscript pp. 14-15; Supplement pp. 9-10 and 12-13.
+R2.7,"response, revised text or archived-data analysis completed",Section 2; bibliography; analysis/literature_metadata.json. Clean manuscript pp. 4-5.
+R2.8,"response, revised text or archived-data analysis completed",Section 5.5; Section 6.4; Supplement S9. Clean manuscript pp. 15 and 24-25; Supplement pp. 9-10.
+R2.9,"response, revised text or archived-data analysis completed","Title; Section 1; Section 6.3; Section 7; Supplement S10. Clean manuscript pp. 3, 24 and 27-29."
+R3.general,"response, revised text or archived-data analysis completed",Overview below; individual locations are given with each numbered response.
+R3.1,NEW EXPERIMENT REQUIRED,Section 6.3; Supplement S10; REVISION_STATUS.md. Clean manuscript pp. 21-22 and 24; Supplement p. 11.
+R3.2,"response, revised text or archived-data analysis completed",Section 3.1; Section 5.5; Section 6.4; Supplement S9; analysis/normalization.csv. Clean manuscript pp. 6 and 24-25; Supplement pp. 9-10.
+R3.3,"response, revised text or archived-data analysis completed",Section 5.4; Supplement S11; analysis/timing.csv and analysis/provenance.json. Clean manuscript p. 14; Supplement pp. 12-13.
+R3.4,"response, revised text or archived-data analysis completed",Table 3; Section 6.4; original archive reports/test_report_pooled/contrasts.csv. Clean manuscript pp. 17 and 25.
+R4.general,"response, revised text or archived-data analysis completed","Sections 1, 5.4, 5.5, 6.3 and 7; Supplement S9-S11. Clean manuscript pp. 3, 14-15, 21-24 and 27-29; Supplement pp. 9-13."
+R5.general,"response, revised text or archived-data analysis completed",Overview below; individual locations are given with each numbered response.
+R5.1,"response, revised text or archived-data analysis completed","Section 6.3, opening paragraph. Clean manuscript pp. 21-22."
+R5.2,"response, revised text or archived-data analysis completed","Captions of Tables 2, 3 and 6; analysis/provenance.json. Clean manuscript pp. 16-17 and 23."
+R5.3,"response, revised text or archived-data analysis completed",Table 8 caption; Section 6.5. Clean manuscript pp. 26-27.
+R5.4,"response, revised text or archived-data analysis completed",Section 2; Section 7; bibliography; analysis/literature_metadata.json. Clean manuscript pp. 5 and 28-29.

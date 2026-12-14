@@ -1,0 +1,1 @@
+{"frozen_at_utc":"2026-12-09T05:09:25.651404+00:00","protocol_sha256":"f8c3cecaa0022c6926ebb14456af870d942b503a585f90f88651eab6cc53bb9d","jobs":6870,"job_counts":{"ablation":5910,"initialization":624,"D_quantum":96,"order_diagnostic":120,"external":120},"estimated_search_wall_hours":14.3125}

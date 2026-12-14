@@ -3,6 +3,7 @@
 This repository contains code, generated data and reproducibility materials
 for dense fixed-shape facility layout under a time budget.
 
+- **JCDE revision:** [additional experiment code and data](jcde_revision/README.md), including numerical records and reproduction instructions.
 - **Current ITOR revision:** [operator portfolio archive](itor_revision/README.md),
   with three matched selection rules, a frozen test suite, flow and obstacle
   experiments, models, recorded protocols and analyzed results.
