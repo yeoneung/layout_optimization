@@ -13,8 +13,8 @@ The script verifies the file manifests and reproduces the paired comparisons
 and benchmark summaries from saved seed-level objectives. The complete cutoff
 layouts and frozen geometry fixtures are retained in the separate raw archive.
 
-The journal downloads contain the same numerical records and analysis code.
-Extract both ZIP files into the same directory to run the command above.
+Download both ZIP files below and extract them into one directory, or use
+this directory directly to run the command above.
 
 - [Computational supplement](computational_supplement.zip)
 - [Seed-level results](seed_level_data.zip)
